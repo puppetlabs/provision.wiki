@@ -22,7 +22,7 @@ Below is a set of extended functionality that allows users to install pe / agent
     # This teardown plan will decommission all the machines inside of the inventory.yaml file
     bundle exec bolt --modulepath $(pwd)/spec/fixtures/modules/ plan run provision::teardown --inventoryfile inventory.yaml
     
-    What a run looks like:
+This is what a run looks like:
 
 ```
 ➜  provision git:(FM-8335) ✗ bundle exec bolt --modulepath $(pwd)/spec/fixtures/modules/ plan run provision::provisioner
