@@ -11,6 +11,8 @@ Below is a set of extended functionality that allows users to install pe / agent
 5. adding agents to the pe server
 6. finally running simple code against the two agents, where we set the MOTD for those machines.
 
+Here are the steps to run it:
+
     bundle install --path .bundle/gems/ --jobs 4
     bundle exec rake spec_prep
     # this will provision machines, and label them in the inventory files
