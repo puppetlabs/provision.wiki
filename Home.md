@@ -26,7 +26,6 @@ rewrites the site.pp /etc/puppetlabs/code/environments/production/manifests with
 
 It will read the inventory file, and look for a node that has the role of pe. It will take all nodes with the role of agent, install puppet 6 and register that node with the pe server (running 'puppet agent -t')
 
-
 ### teardown
 
 It will read the inventory file, and tear down any nodes listed.
