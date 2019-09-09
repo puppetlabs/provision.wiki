@@ -2,7 +2,7 @@
 
 This puppet module allows users to provision vm's/images using a variety of tasks. They are detailed in the https://github.com/puppetlabs/provision/blob/master/README.md. 
 
-## Experimental features
+## Using provision to do more - a walk through
 Below is a set of extended functionality that allows users to install pe / agents / and run code against machines/images. Below is the workflow:
 
 1. provision 3 systems
