@@ -20,9 +20,27 @@ Creates a manifest file for a target node on pe server.
 
 rewrites the site.pp /etc/puppetlabs/code/environments/production/manifests with whatever manifest you pass.
 
-## Additional plans
+## Additional plans - general purpose
+
+### agents
+
+It will read the inventory file, and look for a node that has the role of pe. It will take all nodes with the role of agent, install puppet 6 and register that node with the pe server (running 'puppet agent -t')
+
+
+### teardown
+
+It will read the inventory file, and tear down any nodes listed.
+
+## Additional plans - hard coded examples
 
 ### provisioner
 
 A hardcoded example plan that will spin up 3 machines on vmpooler, and set the appropriate roles to agents and pe.
 
+### server_setup
+
+A hardcoded example plan that will call the install_pe task and install it on the node that has the role of pe. Then the motd module is installed and set the UI password for pe to litmus.
+
+### tester
+
+A hardcoded example plan that sets the motd on all of the nodes that have the role of agent.
