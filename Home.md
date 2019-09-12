@@ -34,12 +34,16 @@ It will read the inventory file, and tear down any nodes listed.
 
 ### provisioner
 
-A hardcoded example plan that will spin up 3 machines on vmpooler, and set the appropriate roles to agents and pe.
+A hard coded example plan that will spin up 3 machines on vmpooler, and set the appropriate roles to agents and pe.
 
 ### server_setup
 
-A hardcoded example plan that will call the install_pe task and install it on the node that has the role of pe. Then the motd module is installed and set the UI password for pe to litmus.
+A hard coded example plan that will call the install_pe task and install it on the node that has the role of pe. Then the motd module is installed and set the UI password for pe to litmus.
 
 ### tester
 
 A hardcoded example plan that sets the motd on all of the nodes that have the role of agent.
+
+### run_spec_tests
+
+A hard coded example plan that runs serverspec tests only against nodes that have the role of agent.
