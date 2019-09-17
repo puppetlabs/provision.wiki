@@ -12,6 +12,21 @@ There are a number of helper tasks and helper plans in this module, that gives e
 
 Installs a PE instance, turns on autosigning. hard-coded to install 2019.2 
 
+### run_tests
+
+Runs rspec tests against a SUT. this task runs against localhost.
+
+```
+➜ puppetlabs-motd git:(FM-8456) ✗ bundle exec bolt --modulepath /home/tp/workspace/:/home/tp/.puppetlabs/bolt/modules task run provision::run_tests --nodes localhost sut=olj2xnycawb1obx.delivery.puppetlabs.net Started on localhost...
+Finished on localhost:
+{
+"status": "ok",
+"result": "......\n\nFinished in 1 minute 35.23 seconds (files took 5.45 seconds to load)\n6 examples, 0 failures\n\n"
+}
+Successful on 1 node: localhost
+Ran on 1 node in 101.33 seconds
+```
+
 ### update_node_pp
 
 Creates a manifest file for a target node on pe server.
@@ -29,6 +44,10 @@ It will read the inventory file, and look for a node that has the role of pe. It
 ### teardown
 
 It will read the inventory file, and tear down any nodes listed.
+
+### tests_against_agents
+
+It will read the inventory file, and run rspec tests against any non-pe target
 
 ## Additional plans - hard coded examples
 
